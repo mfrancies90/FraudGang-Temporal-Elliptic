@@ -1,0 +1,14 @@
+# Installed by Stage 0a of the notebook (Colab, Python 3.12, CUDA 12.4)
+torch==2.4.0
+dgl==2.4.0  # GPU build from the dglteam conda channel (th24_cu124)
+torchdata==0.8.0
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+networkx
+pydantic
+pyyaml
+psutil
+gdown
